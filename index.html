@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento de Entrevistas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1> Agendamento de Entrevistas</h1>
+
+        <div class="form-box">
+            <input id="nomeInput" type="text" placeholder="Digite o nome do entrevistado">
+            <button onclick="adicionarNome()">Adicionar</button>
+        </div>
+
+        <button class="gerar-btn" onclick="gerarAgendamentos()">Gerar Agendamentos</button>
+
+        <h2>Lista de Agendamentos</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Horário</th>
+                    <th>Entrevistado</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaAgendamentos"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
